@@ -1,0 +1,5 @@
+[upstream]
+	repo = coreyhaines31/marketingskills
+	branch = main
+	path = skills/aso
+	skill = aso
