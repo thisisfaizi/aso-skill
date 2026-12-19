@@ -25,6 +25,8 @@ ln -s "$PWD/aso-skill/skills/aso" ~/.claude/skills/aso
 
 ## Changes from the original
 
-- None yet — identical to the original. Improvements will be added here as they are made.
+- New file [`skills/aso/references/kids-and-new-listings.md`](skills/aso/references/kids-and-new-listings.md):
+  writing a first Google Play listing before it's live (title pattern, char counts in code, banned words), kids'/Families
+  trust copy, category matching, and the fastlane `supply` folder layout.
 - Links to sibling skills from [marketingskills](https://github.com/coreyhaines31/marketingskills)
   are kept as written by the original author; install that collection to use them.

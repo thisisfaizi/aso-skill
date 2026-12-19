@@ -38,6 +38,10 @@ If the app is the user's and the `asc` command is installed and signed in (see t
 
 Without the CLI, ask for an export or a screenshot from the App Store Connect web console. It only covers the user's own apps; competitor listings still come from the public page. Google Play has no equivalent here: use Google Play Console.
 
+## No Live Listing Yet?
+
+For a first release (nothing to fetch), write the listing against the same criteria: see `references/kids-and-new-listings.md` (also covers kids' and Families apps).
+
 ## Phase 1 — Identify Store & Fetch
 
 ### Detect store type from URL
